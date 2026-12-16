@@ -5,6 +5,28 @@
 
 ## Entries
 
+### 2026-12-04 - Eight Dependabot bumps land on main while Driiva is paused
+
+PRs #160, #161, #162, #165, #166, #167, #171 and #173, merged 2026-12-04. Dependency changes only,
+no source changes.
+
+- **`/functions`:** `vite` 8.3.2 to 8.3.4, `@types/node` 26.5.1 to 26.6.4,
+  `@typescript-eslint/eslint-plugin` 8.70.0 to 8.71.1.
+- **Root:** `firebase` 12.19.0 to 13.3.0 (a major) and `firebase-admin` 14.5.0 to 14.5.1 in the
+  firebase group, `lucide-react` 1.42.0 to 1.53.0, `@radix-ui/react-slider` 1.4.7 to 1.5.0,
+  `@radix-ui/react-hover-card` 1.1.23 to 1.1.24, and the dev-deps group (22 updates, including
+  majors for `@firebase/rules-unit-testing` 6.0.0, `@testing-library/jest-dom` 8.0.0 and `jsdom`
+  31.0.1).
+
+**Verified:** not checked here. The commit messages carry no test results, and the `firebase` 13
+client major is worth a full test run before the pause lifts.
+
+### 2026-10-26 - Roadmap marked paused
+
+`0e4a2a1`. Docs only. Driiva is paused: `ROADMAP.md` carries a paused note (no ticket scheduled, the
+list stands as the state on 10 Oct), and the Phase 2 sign-off (D1 to D13) in `docs/rebuild_plan.md`
+is parked, not rejected.
+
 ### 2026-10-08 - Eight Dependabot bumps land on main
 
 PRs #152 to #159, merged 2026-10-08 (the bump commits are dated 5 Oct). Dependency changes only,
