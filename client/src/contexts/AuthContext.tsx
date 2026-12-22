@@ -46,7 +46,7 @@ async function readOnboardingFromFirestore(uid: string): Promise<boolean> {
 
 // Emails listed here are granted admin access without needing a Firestore document.
 // Set VITE_ADMIN_EMAILS in Vercel → Settings → Environment Variables.
-// e.g. j.o.adu@hotmail.co.uk,jamal@driiva.co.uk
+// e.g. first@example.com,second@example.com
 const ADMIN_EMAILS_ENV = (import.meta.env.VITE_ADMIN_EMAILS || '')
   .split(',')
   .map((e: string) => e.trim().toLowerCase())

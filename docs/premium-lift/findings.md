@@ -6,7 +6,7 @@
 - Untracked: .claude/, hyperframes/09-app-walkthrough + 2 renders.
 
 ## Keith email context (P1c) - pulled 9 Aug via CDP Gmail (jamal@driiva.co.uk)
-Keith Cheng = Driiva **Product Lead** (keithcheng0406@gmail.com; GitHub write access to mrshippers/Driiva invited 3 Aug; TestFlight invite pending Jamal's App Store Connect setup).
+Keith Cheng = Driiva **Product Lead** (GitHub write access to mrshippers/Driiva invited 3 Aug; TestFlight invite pending Jamal's App Store Connect setup).
 
 ### 5 Aug (latest, "Fwd: Driiva - access and one for you to think about")
 - Promo video: better with real screenshots but "still a bit flat... not exciting enough".
