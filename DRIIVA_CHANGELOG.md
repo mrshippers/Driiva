@@ -5,6 +5,13 @@
 
 ## Entries
 
+### 2026-12-22 - Personal emails removed from the public repo
+
+PR #181, merged 2026-12-22. Two personal email addresses used as an example came out of a comment in
+`AuthContext.tsx`, and one came out of `docs/premium-lift/findings.md`. No behaviour change.
+
+**Verified:** not checked here. The commit message carries no test results.
+
 ### 2026-12-04 - Eight Dependabot bumps land on main while Driiva is paused
 
 PRs #160, #161, #162, #165, #166, #167, #171 and #173, merged 2026-12-04. Dependency changes only,
